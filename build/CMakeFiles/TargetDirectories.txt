@@ -1,0 +1,3 @@
+/home/jaguar/Desktop/gongora/build/CMakeFiles/programa.dir
+/home/jaguar/Desktop/gongora/build/CMakeFiles/edit_cache.dir
+/home/jaguar/Desktop/gongora/build/CMakeFiles/rebuild_cache.dir
